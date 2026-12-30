@@ -5,7 +5,7 @@
   <a href="https://arxiv.org/abs/2504.06961"><strong>arXiv</strong></a>
   |
   <a href="https://x.com/ju_yuanchen/status/1914692567062478951"><strong>Twitter</strong></a> 
-  | <a href="https://docs.google.com/forms/d/e/1FAIpQLSfhPcAdky8ZojjPlSSHN4ubYqc7WHIwfiqFW2L5YpqAHbbVgg/viewform"><strong>Dataset</strong></a>
+  | <a href="https://drive.google.com/drive/folders/1uUeIr9MihRXn_C9eGKt9Ah7ycdm2TniA?usp=sharing"><strong>Dataset</strong></a>
 
   <a href="https://scholar.google.com.hk/citations?hl=zh-CN&user=UZSbtlsAAAAJ">Yu Qi*</a>, 
   <a href="https://scholar.google.com.hk/citations?user=jOPXmhIAAAAJ&hl=zh-CN">Yuanchen Ju*</a>, 
@@ -45,11 +45,13 @@ git clone https://github.com/ThibaultGROUEIX/ChamferDistancePytorch.git
 
 ## 🧩 Dataset
 
-2BY2 Dataset has been released. To obtain our dataset, please fill out this [form](https://docs.google.com/forms/d/e/1FAIpQLSfhPcAdky8ZojjPlSSHN4ubYqc7WHIwfiqFW2L5YpqAHbbVgg/viewform?usp=sharing).
+2BY2 Dataset has been released. Please fill out this [form](https://docs.google.com/forms/d/e/1FAIpQLSfhPcAdky8ZojjPlSSHN4ubYqc7WHIwfiqFW2L5YpqAHbbVgg/viewform?usp=sharing).
 
-[GDRIVE link to the data](https://drive.google.com/drive/folders/1uUeIr9MihRXn_C9eGKt9Ah7ycdm2TniA?usp=sharing)
+[Link to the data](https://drive.google.com/drive/folders/1uUeIr9MihRXn_C9eGKt9Ah7ycdm2TniA?usp=sharing)
 
 [News] 🆕Sep-29-2025: We have fixed some mis-match problems in the dataset and update the new mesh in the original link.
+
+🆕Dec-30-2026: We have updated the symmetry annotation in the dataset.
 
 ## 🍰 Dataset Utility Support
 It is recommended to use our pre-generated point cloud. In the meantime, you can also generate your own point cloud, add your own data, or generate **URDF(Unified Robot Description Format)** file for robot simulation purpose, please see `data_util` folder for more detailed instructions.
